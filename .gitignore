@@ -1,0 +1,10 @@
+# Personal files created by the tool
+backups/
+recording.txt
+
+# Earlier experiments, kept locally only
+_old/
+
+# Local agent instructions
+CLAUDE.md
+AGENTS.md
